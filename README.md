@@ -1,10 +1,10 @@
-# VCrawler · Kaplica Popiołu
+# VCrawler · Trzeci gwizd
 
-Pierwszoosobowa wyprawa do opuszczonej kaplicy. Odczytaj wskazówki, zmierz się z Wdową Dzwonnika i znajdź drogę do krypty.
+Przetrzyj zamglone lustro i wejdź do pierwszej galerii. Przy każdej wyprawie zmienia się układ podziemi. Gra po polsku na jedną sesję. W menu pauzy znajdziesz też drugi rozdział, **Kaplicę Popiołu**.
 
 **[Strona gry, zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/)** · [Pobierz najnowsze wydanie](https://github.com/PanBartosz/VCrawler-site/releases/latest)
 
-![Wnętrze kaplicy](assets/entrance.png)
+![Przed lustrem](assets/lustro.png)
 
 Wybierz archiwum dla Linuksa lub Windows, rozpakuj je w całości i uruchom VCrawler. Zostaw plik PCK i katalog z bibliotekami .NET obok programu. Wymagany jest system x86-64 i obsługa Vulkan.
 
