@@ -63,7 +63,7 @@ h3{font-size:clamp(31px,3.3vw,48px);margin-block:13px 20px}
 dl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);font:17px/1.35 var(--display)}
 dt,dd{padding-block:10px;border-bottom:1px solid var(--line)}
 dd{text-align:right;color:var(--gold)}
-.download{text-align:center;background:linear-gradient(#080d0ac9,#0d100de8),url(assets/izba.png) center 52% / cover;border-block:1px solid var(--line)}
+.download{text-align:center;background:linear-gradient(#080d0ac9,#0d100de8),url(assets/izba.png?v=040) center 52% / cover;border-block:1px solid var(--line)}
 .download h2+p{max-width:570px;margin:12px auto 30px}
 .download .label,.download .actions{justify-content:center}
 .download .label{margin-top:13px}

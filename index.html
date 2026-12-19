@@ -7,11 +7,11 @@
   <meta name="description" content="Przetrzyj lustro. Odkrywaj za każdym razem inny układ podziemnych galerii w polskim dungeon crawlerze 3D. Dwa grywalne rozdziały na Windows i Linuksa.">
   <meta name="theme-color" content="#11140f">
   <meta property="og:title" content="VCrawler · Trzeci gwizd">
-  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/lustro.png">
+  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/lustro.png?v=040">
   <link rel="icon" href="assets/sigil.svg" type="image/svg+xml">
   <link rel="preload" href="assets/LinLibertine_RZah.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=030">
-  <script defer src="page.js?v=030"></script>
+  <link rel="stylesheet" href="style.css?v=040">
+  <script defer src="page.js?v=040"></script>
 </head>
 <body>
   <header><nav class="wrap" aria-label="Nawigacja główna">
@@ -22,14 +22,14 @@
   </nav></header>
   <main>
     <section class="hero" id="poczatek">
-      <div class="art"><img src="assets/lustro.png" alt="Blada twarz w lustrze i dłoń z czarną żyłą" fetchpriority="high"></div>
+      <div class="art"><img src="assets/lustro.png?v=040" alt="Blada twarz w lustrze i dłoń z czarną żyłą" fetchpriority="high"></div>
       <div class="wrap lead">
-        <p class="label">Dungeon crawler 3D <i></i> v0.3.0</p>
+        <p class="label">Dungeon crawler 3D <i></i> v0.4.0</p>
         <h1>Trzeci<br><em>gwizd</em></h1>
         <p class="quote">Wytarłem parę z lustra.<br>Ślad palców został po drugiej stronie.</p>
         <div class="actions">
           <a class="cta" href="#pobierz">Pobierz grę <span aria-hidden="true">↓</span></a>
-          <a id="watch" href="assets/gwizd.mp4"><span class="play" aria-hidden="true">▶</span> Zobacz zwiastun</a>
+          <a id="watch" href="assets/gwizd.mp4?v=040"><span class="play" aria-hidden="true">▶</span> Zobacz zwiastun</a>
         </div>
       </div>
       <div class="wrap baseline"><span>Windows &nbsp;·&nbsp; Linux</span><a href="#kronika" aria-label="Przejdź do kroniki">⌄</a><span>Jeden gracz</span></div>
@@ -37,7 +37,7 @@
     <section id="kronika" class="wrap ledger">
       <div class="heading"><span class="label">Z dziennika wyprawy</span><h2>Pod ziemią</h2></div>
       <div id="gallery">
-        <figure><button id="enlarge" aria-label="Powiększ widok z gry"><img id="scene" src="assets/galeria.png" alt="Trzy owalne lustra pod oknami galerii" width="640" height="360"><span aria-hidden="true">⤢</span></button>
+        <figure><button id="enlarge" aria-label="Powiększ widok z gry"><img id="scene" src="assets/galeria.png?v=040" alt="Trzy owalne lustra pod oknami galerii" width="640" height="360"><span aria-hidden="true">⤢</span></button>
           <figcaption><span id="counter">I / VI</span><span id="legend">Pierwsza galeria</span></figcaption>
         </figure>
         <div class="entry" aria-live="polite">
@@ -56,22 +56,22 @@
     </section>
     <section id="pobierz" class="download">
       <div class="wrap"><img src="assets/sigil.svg" width="76" height="85" alt="">
-        <p class="label">Grywalny prototyp · v0.3.0</p>
+        <p class="label">Grywalny prototyp · v0.4.0</p>
         <h2>Dwie wyprawy</h2>
-        <p>W <em>Trzecim gwizdzie</em> układ sal zmienia się przy każdej wyprawie. Historia zachowuje swój bieg. Do <em>Kaplicy Popiołu</em> wejdziesz z menu pauzy.</p>
+        <p>W <em>Trzecim gwizdzie</em> układ sal zmienia się przy każdej wyprawie. W trzeciej galerii nasłuchuj kroków na mokrym kamieniu. Do <em>Kaplicy Popiołu</em> wejdziesz z menu pauzy.</p>
         <div class="actions">
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/latest/download/VCrawler-windows-x86_64.zip">Windows <small>ZIP</small> ↓</a>
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/latest/download/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ</small> ↓</a>
+          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.4.0/VCrawler-windows-x86_64.zip">Windows <small>ZIP</small> ↓</a>
+          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.4.0/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ</small> ↓</a>
         </div>
         <p>Po polsku · x86-64 · Vulkan · Bez zapisu między sesjami</p>
         <p>Rozpakuj całe archiwum. Uruchom VCrawler.exe w Windows lub VCrawler.x86_64 na Linuksie.</p>
-        <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases">Historia wydań i sumy kontrolne ↗</a>
+        <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0">Co nowego w v0.4.0 i sumy kontrolne ↗</a>
       </div>
     </section>
   </main>
   <footer class="wrap"><span>VCrawler &nbsp;·&nbsp; PanBartosz</span><a href="#poczatek">Wróć na górę ↑</a></footer>
   <dialog aria-label="Podgląd gry"><button id="close" aria-label="Zamknij podgląd">×</button>
-    <video src="assets/gwizd.mp4" controls preload="none" playsinline aria-label="Zwiastun rozgrywki bez dialogów"></video>
+    <video src="assets/gwizd.mp4?v=040" controls preload="none" playsinline aria-label="Zwiastun rozgrywki bez dialogów"></video>
     <img id="full" alt="" hidden>
   </dialog>
 </body>

@@ -5,7 +5,7 @@ const entries = [
   ['odbicie', 'Pod kapturem', 'Stał bokiem. Widzę teraz, że przyciskał palec do ust. Wtedy zdawało mi się, że wskazuje drogę.', 'Zakapturzona postać z dłonią przy twarzy'],
   ['garda', 'Cień', 'Znał każde moje cięcie. Po trzecim odłożyłem ostrze na bok i czekałem, aż pierwszy się poruszy.', 'Pojedynek z rycerzem o pustej przyłbicy'],
   ['zapiski', 'Rachuba kroków', 'Na marginesie planu notuję, co pokazały mi lustra. Dwa razy już rysowałem tę salę. Za każdym razem wejście wypadało gdzie indziej.', 'Ręcznie kreślona mapa i lista zapisków'],
-  ['odlew', 'Za progiem', 'Potrąciłem go butem. Brąz zadzwonił na kamieniu i potoczył się pod ścianę. Kiedy starłem nalot, zobaczyłem drobne litery.', 'Dłonie i zaśniedziały gwizdek nad posadzką'],
+  ['odlew', 'Za progiem', 'Potrąciłem go butem. Brąz zadzwonił na kamieniu i potoczył się pod ścianę. Kiedy starłem nalot, zobaczyłem drobne litery.', 'Dłoń podnosi zaśniedziały gwizdek z posadzki'],
   ['izba', 'Okno', 'W tej izbie pamiętam skrzypienie desek. Za oknem usiadł ptak. Przez chwilę chciałem odpowiedzieć mu tak jak dawniej.', 'Uchylona okiennica i drzwi w mrocznej izbie']
 ]
 const roman = ['I', 'II', 'III', 'IV', 'V', 'VI']
@@ -43,7 +43,7 @@ let current = 0
 function show(index) {
   current = (index + entries.length) % entries.length
   const [file, name, desc, alt] = entries[current]
-  get('scene').src = 'assets/' + file + '.png'
+  get('scene').src = 'assets/' + file + '.png?v=040'
   get('scene').alt = alt
   get('title').textContent = get('legend').textContent = name
   get('counter').textContent = roman[current] + ' / VI'
