@@ -3,82 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>VCrawler · Baszta</title>
-  <meta name="description" content="Otwórz oczy na balkonie Baszty. Zejdź w głąb wieży i odkryj dziewięć komnat losowanego lochu. Zagraj w wersję testową na Windows i Linuksie.">
-  <meta name="theme-color" content="#11140f">
-  <meta property="og:title" content="VCrawler · Baszta">
-  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/dolina.png?v=050t5">
+  <title>Baszta · VCrawler</title>
+  <meta name="description" content="Nieśmiertelny rycerz schodzi do lochów pod własną wieżą. Gra na Windows i Linuksa.">
+  <meta name="theme-color" content="#090b09">
+  <meta property="og:title" content="Baszta · VCrawler">
+  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/dolina.png">
   <link rel="icon" href="assets/sigil.svg" type="image/svg+xml">
   <link rel="preload" href="assets/LinLibertine_RZah.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=050t5">
-  <script defer src="page.js?v=050t5"></script>
+  <link rel="stylesheet" href="style.css?v=dolina">
+  <script defer src="page.js?v=dolina"></script>
+  <noscript><style>dialog:target { display: block; position: fixed; inset: 0; box-shadow: 0 0 0 100vmax #050704f5 }</style></noscript>
 </head>
 <body>
-  <header><nav class="wrap" aria-label="Nawigacja główna">
-    <a class="brand" href="#poczatek"><img src="assets/sigil.svg" width="38" height="44" alt="">VCrawler</a>
-    <a class="link" href="#kronika">Kronika</a>
-    <a class="link" href="#sterowanie">Sterowanie</a>
-    <a class="border" href="#pobierz">Pobierz grę <span aria-hidden="true">↓</span></a>
-  </nav></header>
-  <main>
-    <section class="hero" id="poczatek">
-      <div class="art"><img src="assets/dolina.png?v=050t5" alt="Księżyc nad uśpioną doliną i warownia w deszczu" fetchpriority="high"></div>
-      <div class="wrap lead">
-        <p class="label">Próba <i></i> v0.5.0-test.5</p>
-        <h1>Baszta</h1>
-        <p class="quote">Jestem tu sam.<br>Na schodach ktoś stawia krok.</p>
-        <div class="actions">
-          <a class="cta" href="#pobierz">Pobierz grę <span aria-hidden="true">↓</span></a>
-          <a id="watch" href="assets/baszta.mp4?v=050t5"><span class="play" aria-hidden="true">▶</span> Zobacz grę</a>
-        </div>
-      </div>
-      <div class="wrap baseline"><span>Windows &nbsp;·&nbsp; Linux</span><a href="#kronika" aria-label="Przejdź do kroniki">⌄</a><span>Jeden gracz</span></div>
-    </section>
-    <section id="kronika" class="wrap ledger">
-      <div class="heading"><span class="label">Z dziennika rycerza</span><h2>W głąb wieży</h2></div>
-      <div id="gallery">
-        <figure><button id="enlarge" aria-label="Powiększ widok z gry"><img id="scene" src="assets/portal.png?v=050t5" alt="Dwie kamienne twarze strzegą wysokich wrót" width="640" height="360"><span aria-hidden="true">⤢</span></button>
-          <figcaption><span id="counter">I / VI</span><span id="legend">Strażnicy</span></figcaption>
-        </figure>
-        <div class="entry" aria-live="polite">
-          <img alt="" src="assets/sigil.svg" width="48" height="54">
-          <h3 id="title">Strażnicy</h3>
-          <p id="description">Przez całą noc słyszałem, jak deszcz uderza o kamień. Dopiero nad ranem zobaczyłem, że woda cieknie im z ust.</p>
-          <div class="arrows"><button data-step="-1" aria-label="Poprzedni wpis">←</button><span id="dots"></span><button data-step="1" aria-label="Następny wpis">→</button></div>
-        </div>
-      </div>
-    </section>
-    <section id="sterowanie" class="wrap guide">
-      <div><p class="label">Podręcznik podróżnego</p><h2>Sterowanie</h2>
-      <p>Na balkonie masz miecz przy pasie i możesz od razu biec. Od pierwszej walki sam decydujesz, kiedy go dobyć. Żeby znów pobiec, opuść gardę i schowaj broń. Pod ziemią masz też dostęp do sakwy.</p>
-      <p>W pauzie wybierz „Filtr obrazu”. Sprawdź różne warianty i siłę na tym samym widoku. W panelu F1 lub X na padzie pokazuje obraz bez filtra i przywraca ostatni wybór.</p>
-      <div class="switch"><button data-input="keyboard" aria-pressed="true">Klawiatura i mysz</button><button data-input="pad" aria-pressed="false">Pad</button></div></div>
-      <dl id="keys"></dl>
-    </section>
-    <section id="pobierz" class="download">
-      <div class="wrap"><img src="assets/sigil.svg" width="76" height="85" alt="">
-        <p class="label">Wersja testowa · v0.5.0-test.5</p>
-        <h2>Zejdź z wieży</h2>
-        <p>Od balkonu do witraża czeka Cię dziewięć komnat. Przy każdym zejściu loch zmienia układ. Obserwuj, jak przed skokiem uginają się łapy i jak po sparowaniu ciosu opada ciężkie ostrze. Nie każda rana powstrzyma atak.</p>
-        <div class="actions">
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/VCrawler-windows-x86_64.zip">Windows <small>ZIP</small> ↓</a>
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ</small> ↓</a>
-        </div>
-        <p>Po polsku · x86-64 · Vulkan · Bez zapisu postępu</p>
-        <p>Rozpakuj całe archiwum do osobnego katalogu. Uruchom VCrawler.exe w Windows lub VCrawler.x86_64 na Linuksie.</p>
-        <p>Gra zawiera sceny przemocy i rozczłonkowania ciał.</p>
-        <div class="versions">
-          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.5">Co zmieniono ↗</a>
-          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/SHA256SUMS">Sumy SHA-256 ↓</a>
-          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0">Archiwum · Trzeci gwizd 0.4.0 ↗</a>
-        </div>
-      </div>
-    </section>
+  <main id="poczatek">
+    <img class="valley" src="assets/dolina.png" alt="Dolina w deszczu. Nad lasem, w świetle księżyca, majaczy warownia." fetchpriority="high">
+    <h1><img src="assets/baszta.svg" alt="Baszta" width="550" height="148"></h1>
+    <nav aria-label="Gra">
+      <a href="#zwiastun" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5 17 10 5 17.5Z"/></svg>Zwiastun
+      </a>
+      <span aria-hidden="true"></span>
+      <a href="#pobierz" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v13m-5-5 5 5 5-5M3 17.5h14"/></svg>Pobierz grę
+      </a>
+    </nav>
+    <footer>
+      <span><img src="assets/sigil.svg" width="27" height="31" alt="">VCrawler</span>
+      <a href="#sterowanie" aria-haspopup="dialog">Sterowanie</a>
+    </footer>
   </main>
-  <footer class="wrap"><span>VCrawler &nbsp;·&nbsp; PanBartosz</span><a href="#poczatek">Wróć na górę ↑</a></footer>
-  <dialog aria-label="Podgląd gry"><button id="close" aria-label="Zamknij podgląd">×</button>
-    <video src="assets/baszta.mp4?v=050t5" controls preload="none" playsinline aria-label="Zwiastun rozgrywki bez dialogów"></video>
-    <img id="full" alt="" hidden>
+  <dialog id="zwiastun" aria-label="Baszta — zwiastun">
+    <a class="close" href="#poczatek" aria-label="Zamknij">×</a>
+    <video src="assets/baszta.mp4?v=dolina" poster="assets/dolina.png" preload="none" playsinline controls width="640" height="360"
+           aria-label="Widok z wieży, otwarcie wrót i zejście po schodach. Słychać deszcz i kroki.">
+      <a href="assets/baszta.mp4?v=dolina">Zwiastun MP4</a>
+    </video>
+  </dialog>
+  <dialog id="pobierz" aria-labelledby="download-title">
+    <a class="close" href="#poczatek" aria-label="Zamknij">×</a>
+    <h2 id="download-title">Pobierz grę</h2>
+    <p>Nieśmiertelny rycerz schodzi do lochów pod własną wieżą.</p>
+    <div class="downloads">
+      <a data-build href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/VCrawler-windows-x86_64.zip">Windows <small>ZIP ↓</small></a>
+      <a data-build href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ ↓</small></a>
+    </div>
+    <p>Po polsku · x86-64 · Vulkan</p>
+    <p>Rozpakuj całe archiwum. Gra nie zapisuje postępów.<br>Zawiera sceny przemocy i rozczłonkowania ciał.</p>
+    <div class="notes">
+      <a id="version" data-build href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.5">Wydanie</a>
+      <a data-build href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.5/SHA256SUMS">Sumy SHA-256</a>
+      <a href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0">Trzeci gwizd ↗</a>
+    </div>
+  </dialog>
+  <dialog id="sterowanie" aria-labelledby="controls-title">
+    <a class="close" href="#poczatek" aria-label="Zamknij">×</a>
+    <h2 id="controls-title">Sterowanie</h2>
+    <div class="key-list" tabindex="0" role="region" aria-label="Klawisze i przyciski">
+      <table>
+        <thead><tr><th>Akcja</th><th>Klawiatura i mysz</th><th>Pad</th></tr></thead>
+        <tbody>
+          <tr><th>Ruch · wzrok</th><td>WASD · mysz</td><td>Lewa · prawa gałka</td></tr>
+          <tr><th>Schowaj lub dobądź miecz</th><td>C</td><td>Krzyżak ↓</td></tr>
+          <tr><th>Bieg z bronią przy pasie</th><td>Trzymaj Shift</td><td>Wciśnij L3</td></tr>
+          <tr><th>Skok · kucanie</th><td>Spacja · Ctrl</td><td>A · B</td></tr>
+          <tr><th>Interakcja</th><td>E</td><td>X</td></tr>
+          <tr><th>Chwyć · puść</th><td>Trzymaj · puść E</td><td>X · ponownie X</td></tr>
+          <tr><th>Cięcie · garda</th><td>LPM · PPM</td><td>RT · LT</td></tr>
+          <tr><th>Ciężki cios</th><td>Q</td><td>Y</td></tr>
+          <tr><th>Odskok</th><td>Spacja</td><td>A</td></tr>
+          <tr><th>Śledzenie celu</th><td>Tab</td><td>R3</td></tr>
+          <tr><th>Sakwa w lochu</th><td>I</td><td>Krzyżak ←</td></tr>
+          <tr><th>Leczenie · hartowanie</th><td>H · U</td><td>Krzyżak ↑ · →</td></tr>
+          <tr><th>Pauza</th><td>Esc</td><td>Menu</td></tr>
+          <tr><th>Porównanie w panelu filtra</th><td>F1</td><td>X</td></tr>
+        </tbody>
+      </table>
+    </div>
   </dialog>
 </body>
 </html>

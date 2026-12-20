@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 148" role="img" aria-label="Baszta">
+  <defs>
+    <filter id="ink" x="-4%" y="-8%" width="108%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".34 .26" numOctaves="3" seed="41" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3" xChannelSelector="R" yChannelSelector="G" result="edge"/>
+      <feColorMatrix in="grain" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  3 2 0 0 -1.04"/>
+      <feComposite in="edge" operator="in"/>
+    </filter>
+    <linearGradient id="bone" x2="0" y2="1">
+      <stop stop-color="#f4ead1"/>
+      <stop offset=".6" stop-color="#e2d5b9"/>
+      <stop offset="1" stop-color="#ab9573"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#ink)" fill="url(#bone)" fill-rule="evenodd">
+    <path transform="translate(-2)" d="M4 13 Q24 14 42 13 C62 11 80 17 80 37 Q80 56 58 65 C78 68 88 78 87 95 C85 119 65 127 43 127 Q23 126 5 129 L16 122 Q19 116 18 74 L17 23 Z
+             M35 18 L34 64 C52 65 62 57 62 39 Q62 15 35 18 Z
+             M34 69 L35 116 Q36 123 46 122 C63 121 69 111 68 94 Q67 66 34 69 Z"/>
+    <path d="M87 124 L96 117 L133 19 L136 17 L169 114 L179 123 L141 123 L151 118 L142 88 L114 89 L105 117 L114 123 Z
+             M116 83 L140 83 L129 48 Z"/>
+    <path transform="translate(2)" d="M243 48 Q232 22 214 27 C197 31 197 49 213 59 L230 70 C264 92 244 130 210 125 Q199 124 193 121 L186 125 L184 93 C192 112 202 122 217 119 C234 116 240 98 220 84 L202 72 C174 52 190 17 220 21 Q234 24 237 25 L243 21 Z"/>
+    <path d="M265 51 L268 20 L275 24 L339 22 L284 118 L316 117 Q330 115 340 93 L335 126 L327 123 L262 124 L317 28 L288 29 Q276 29 265 51 Z"/>
+    <path d="M350 49 L353 19 L360 23 L433 22 L441 18 L442 50 Q435 31 425 29 L405 28 L404 93 L406 117 L418 123 L400 123 L396 141 L392 123 L373 124 L386 117 L388 68 L387 28 L368 29 Q356 31 350 49 Z"/>
+    <path d="M437 125 L449 117 L491 5 L493 4 L531 119 L546 131 L499 128 L511 122 L500 86 L468 87 L458 119 L469 125 Z
+             M470 81 L498 81 L485 40 Z"/>
+  </g>
+</svg>
