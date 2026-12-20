@@ -1,14 +1,14 @@
-# VCrawler · Trzeci gwizd
+# VCrawler · Baszta
 
-Przetrzyj zamglone lustro i wejdź do pierwszej galerii. Przy każdej wyprawie zmienia się układ podziemi. Gra po polsku na jedną sesję. W menu pauzy znajdziesz też drugi rozdział, **Kaplicę Popiołu**.
+Na balkonie pada deszcz. Za plecami masz wrota, a za nimi schody. Przejdź otwarcie gry i dziewięć komnat losowanego lochu. Próbę kończy komnata z witrażem.
 
-**[Strona gry, zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/)** · [Pobierz najnowsze wydanie](https://github.com/PanBartosz/VCrawler-site/releases/latest)
+**[Pobierz v0.5.0-test.1](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.1)** · [Zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/) · [Trzeci gwizd i Kaplica Popiołu, v0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0)
 
-W [wersji 0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0) w obu wyprawach pojawiają się cienie i ślady. Zmieniliśmy tempo wizji, brzmienie gestów i wyposażenie komnat. Numer wydania znajdziesz w menu pauzy.
+![Widok z wieży](assets/dolina.png)
 
-![Przed lustrem](assets/lustro.png)
+Rozpakuj całe archiwum. Uruchom `VCrawler.exe` w Windows lub `./VCrawler.x86_64` na Linuksie. Zostaw plik PCK i katalog z bibliotekami .NET obok programu. Wymagany jest system x86-64 i obsługa Vulkan. Gra jest po polsku, zawiera sceny przemocy i nie zapisuje postępu między sesjami.
 
-Wybierz archiwum dla Linuksa lub Windows, rozpakuj je w całości i uruchom VCrawler. Zostaw plik PCK i katalog z bibliotekami .NET obok programu. Wymagany jest system x86-64 i obsługa Vulkan.
+W pauzie sprawdzisz wersję gry. Pod ziemią zobaczysz tam również numer ziarna. Przy opisie błędu podaj oba numery i ostatnią wykonaną czynność.
 
 To repozytorium zawiera stronę i wydania gry. Archiwa oznaczone przez GitHub jako „Source code” dotyczą wyłącznie strony.
 

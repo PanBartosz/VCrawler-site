@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>VCrawler · Trzeci gwizd</title>
-  <meta name="description" content="Przetrzyj lustro. Odkrywaj za każdym razem inny układ podziemnych galerii w polskim dungeon crawlerze 3D. Dwa grywalne rozdziały na Windows i Linuksa.">
+  <title>VCrawler · Baszta</title>
+  <meta name="description" content="Otwórz oczy na balkonie Baszty. Zejdź w głąb wieży i odkryj dziewięć komnat losowanego lochu. Zagraj w wersję testową na Windows i Linuksie.">
   <meta name="theme-color" content="#11140f">
-  <meta property="og:title" content="VCrawler · Trzeci gwizd">
-  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/lustro.png?v=040">
+  <meta property="og:title" content="VCrawler · Baszta">
+  <meta property="og:image" content="https://panbartosz.github.io/VCrawler-site/assets/dolina.png?v=050t1">
   <link rel="icon" href="assets/sigil.svg" type="image/svg+xml">
   <link rel="preload" href="assets/LinLibertine_RZah.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=040">
-  <script defer src="page.js?v=040"></script>
+  <link rel="stylesheet" href="style.css?v=050t1">
+  <script defer src="page.js?v=050t1"></script>
 </head>
 <body>
   <header><nav class="wrap" aria-label="Nawigacja główna">
@@ -22,56 +22,61 @@
   </nav></header>
   <main>
     <section class="hero" id="poczatek">
-      <div class="art"><img src="assets/lustro.png?v=040" alt="Blada twarz w lustrze i dłoń z czarną żyłą" fetchpriority="high"></div>
+      <div class="art"><img src="assets/dolina.png?v=050t1" alt="Księżyc nad uśpioną doliną i warownia w deszczu" fetchpriority="high"></div>
       <div class="wrap lead">
-        <p class="label">Dungeon crawler 3D <i></i> v0.4.0</p>
-        <h1>Trzeci<br><em>gwizd</em></h1>
-        <p class="quote">Wytarłem parę z lustra.<br>Ślad palców został po drugiej stronie.</p>
+        <p class="label">Próba <i></i> v0.5.0-test.1</p>
+        <h1>Baszta</h1>
+        <p class="quote">Jestem tu sam.<br>Na schodach ktoś stawia krok.</p>
         <div class="actions">
           <a class="cta" href="#pobierz">Pobierz grę <span aria-hidden="true">↓</span></a>
-          <a id="watch" href="assets/gwizd.mp4?v=040"><span class="play" aria-hidden="true">▶</span> Zobacz zwiastun</a>
+          <a id="watch" href="assets/baszta.mp4?v=050t1"><span class="play" aria-hidden="true">▶</span> Zobacz grę</a>
         </div>
       </div>
       <div class="wrap baseline"><span>Windows &nbsp;·&nbsp; Linux</span><a href="#kronika" aria-label="Przejdź do kroniki">⌄</a><span>Jeden gracz</span></div>
     </section>
     <section id="kronika" class="wrap ledger">
-      <div class="heading"><span class="label">Z dziennika wyprawy</span><h2>Pod ziemią</h2></div>
+      <div class="heading"><span class="label">Z dziennika rycerza</span><h2>W głąb wieży</h2></div>
       <div id="gallery">
-        <figure><button id="enlarge" aria-label="Powiększ widok z gry"><img id="scene" src="assets/galeria.png?v=040" alt="Trzy owalne lustra pod oknami galerii" width="640" height="360"><span aria-hidden="true">⤢</span></button>
-          <figcaption><span id="counter">I / VI</span><span id="legend">Pierwsza galeria</span></figcaption>
+        <figure><button id="enlarge" aria-label="Powiększ widok z gry"><img id="scene" src="assets/portal.png?v=050t1" alt="Dwie kamienne twarze strzegą wysokich wrót" width="640" height="360"><span aria-hidden="true">⤢</span></button>
+          <figcaption><span id="counter">I / VI</span><span id="legend">Strażnicy</span></figcaption>
         </figure>
         <div class="entry" aria-live="polite">
           <img alt="" src="assets/sigil.svg" width="48" height="54">
-          <h3 id="title">Pierwsza galeria</h3>
-          <p id="description">Pięć luster, pięć twarzy. Wybrałem tę, która odwróciła wzrok. Za plecami usłyszałem zgrzyt zasuwy.</p>
+          <h3 id="title">Strażnicy</h3>
+          <p id="description">Przez całą noc słyszałem, jak deszcz uderza o kamień. Dopiero nad ranem zobaczyłem, że woda cieknie im z ust.</p>
           <div class="arrows"><button data-step="-1" aria-label="Poprzedni wpis">←</button><span id="dots"></span><button data-step="1" aria-label="Następny wpis">→</button></div>
         </div>
       </div>
     </section>
     <section id="sterowanie" class="wrap guide">
       <div><p class="label">Podręcznik podróżnego</p><h2>Sterowanie</h2>
-      <p>Podejdź do zamglonego lustra i dotknij szkła. Ślady wyprawy znajdziesz na mapie. Zajrzyj do zapisków, jeśli zgubisz trop.</p>
+      <p>Na balkonie możesz swobodnie się poruszać. Kiedy dobywasz miecza, skok ustępuje miejsca odskokowi. Pod ziemią masz też dostęp do sakwy.</p>
       <div class="switch"><button data-input="keyboard" aria-pressed="true">Klawiatura i mysz</button><button data-input="pad" aria-pressed="false">Pad</button></div></div>
       <dl id="keys"></dl>
     </section>
     <section id="pobierz" class="download">
       <div class="wrap"><img src="assets/sigil.svg" width="76" height="85" alt="">
-        <p class="label">Grywalny prototyp · v0.4.0</p>
-        <h2>Dwie wyprawy</h2>
-        <p>W <em>Trzecim gwizdzie</em> układ sal zmienia się przy każdej wyprawie. W trzeciej galerii nasłuchuj kroków na mokrym kamieniu. Do <em>Kaplicy Popiołu</em> wejdziesz z menu pauzy.</p>
+        <p class="label">Wersja testowa · v0.5.0-test.1</p>
+        <h2>Zejdź z wieży</h2>
+        <p>Przejdź od balkonu Baszty przez dziewięć komnat aż do witraża. Przy każdym nowym zejściu zmienia się układ lochu. Gdy coś Cię zatrzyma, w pauzie znajdziesz numer ziarna, który pozwoli nam odtworzyć Twoją wyprawę.</p>
         <div class="actions">
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.4.0/VCrawler-windows-x86_64.zip">Windows <small>ZIP</small> ↓</a>
-          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.4.0/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ</small> ↓</a>
+          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.1/VCrawler-windows-x86_64.zip">Windows <small>ZIP</small> ↓</a>
+          <a class="cta" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.1/VCrawler-linux-x86_64.tar.gz">Linux <small>TAR.GZ</small> ↓</a>
         </div>
         <p>Po polsku · x86-64 · Vulkan · Bez zapisu między sesjami</p>
         <p>Rozpakuj całe archiwum. Uruchom VCrawler.exe w Windows lub VCrawler.x86_64 na Linuksie.</p>
-        <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0">Co nowego w v0.4.0 i sumy kontrolne ↗</a>
+        <p>Gra zawiera sceny przemocy i rozczłonkowania ciał.</p>
+        <div class="versions">
+          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.1">Opis próby ↗</a>
+          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/download/v0.5.0-test.1/SHA256SUMS">Sumy SHA-256 ↓</a>
+          <a class="history" href="https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0">Archiwum · Trzeci gwizd 0.4.0 ↗</a>
+        </div>
       </div>
     </section>
   </main>
   <footer class="wrap"><span>VCrawler &nbsp;·&nbsp; PanBartosz</span><a href="#poczatek">Wróć na górę ↑</a></footer>
   <dialog aria-label="Podgląd gry"><button id="close" aria-label="Zamknij podgląd">×</button>
-    <video src="assets/gwizd.mp4?v=040" controls preload="none" playsinline aria-label="Zwiastun rozgrywki bez dialogów"></video>
+    <video src="assets/baszta.mp4?v=050t1" controls preload="none" playsinline aria-label="Zwiastun rozgrywki bez dialogów"></video>
     <img id="full" alt="" hidden>
   </dialog>
 </body>

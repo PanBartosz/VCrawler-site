@@ -15,8 +15,8 @@ nav{height:94px;gap:40px;border-bottom:1px solid var(--line);font:17px var(--dis
 .border{border:1px solid #c9a46499;padding:9px 16px}
 .border span,.cta span{margin-left:13px;font-size:21px}
 .hero{isolation:isolate;position:relative;display:grid;align-items:center;min-height:clamp(670px,96svh,940px);overflow:hidden;background:#0d100c}
-.art{position:absolute;inset:0 -34% 0 0;z-index:-1}
-.art img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;image-rendering:pixelated}
+.art{position:absolute;inset:0 -11% 0 0;z-index:-1}
+.art img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;image-rendering:pixelated}
 .art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090e0bfa 3%,#0b100de8 21%,#080d09ab 37%,#16180a22 59%,#0d120a0a 70%,#060804a6 94%),linear-gradient(0deg,#10120f 0%,#090d0960 23%,transparent 60%,#0d0e0a9c)}
 .lead{padding:138px 0 100px}
 .label,.baseline,footer,figcaption,small{font:12px/1.5 var(--display);text-transform:uppercase;letter-spacing:.18em;color:var(--gold)}
@@ -63,7 +63,9 @@ h3{font-size:clamp(31px,3.3vw,48px);margin-block:13px 20px}
 dl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);font:17px/1.35 var(--display)}
 dt,dd{padding-block:10px;border-bottom:1px solid var(--line)}
 dd{text-align:right;color:var(--gold)}
-.download{text-align:center;background:linear-gradient(#080d0ac9,#0d100de8),url(assets/izba.png?v=040) center 52% / cover;border-block:1px solid var(--line)}
+.download{text-align:center;background:linear-gradient(#080d0ac9,#0d100de8),url(assets/szklo.png?v=050t1) center 52% / cover;border-block:1px solid var(--line)}
+.versions{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 25px;margin-top:1.2em}
+.versions .history{margin:0}
 .download h2+p{max-width:570px;margin:12px auto 30px}
 .download .label,.download .actions{justify-content:center}
 .download .label{margin-top:13px}
