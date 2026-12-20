@@ -5,13 +5,14 @@ const entries = [
   ['schody', 'Spocznik', 'Przy trzeciej lampie zgubiłem rachubę. Podniosłem wzrok i zobaczyłem na murze tę samą rysę.', 'Strome stopnie przy świetle jednej latarni'],
   ['nawa', 'Dolna sala', 'Powietrze stoi. Łańcuchy wciąż się kołyszą.', 'Sklepiona sala z żelaznymi prętami w półmroku'],
   ['klatka', 'Oddech', 'Kiedy wstrzymuję oddech, przez chwilę słyszę drugi.', 'Za prętami majaczy skulona postać'],
-  ['zejscie', 'Pod ziemią', 'Na wieży mogłem liczyć lampy. Tu każde drzwi prowadzą gdzie indziej, niż pamiętam.', 'Kamienne łuki i otwarta skrzynia przy wejściu do lochu'],
-  ['pielgrzym', 'Pielgrzym', 'Z daleka wziąłem go za człowieka. Opuściłem nawet miecz.', 'Przy świetle świec widać zgiętą postać']
+  ['zejscie', 'Pod ziemią', 'Na wieży mogłem liczyć lampy. Tu każde drzwi prowadzą gdzie indziej, niż pamiętam.', 'Pod kamiennym łukiem widać korytarz i odległą kratę'],
+  ['pielgrzym', 'Pielgrzym', 'Z daleka wziąłem go za człowieka. Opuściłem nawet miecz.', 'Przy świetle latarni widać zgarbioną postać przy pulpicie']
 ]
 const roman = ['I', 'II', 'III', 'IV', 'V', 'VI']
 const controls = [
   ['Ruch · wzrok', 'WASD · mysz', 'Lewa · prawa gałka'],
-  ['Bieg na wieży', 'Shift', 'L3'],
+  ['Schowaj · dobądź miecz', 'C', 'Krzyżak ↓'],
+  ['Bieg po schowaniu', 'Przytrzymaj Shift', 'Wciśnij L3'],
   ['Skok · kucanie', 'Spacja · Ctrl', 'A · B'],
   ['Interakcja', 'E', 'X'],
   ['Chwyt · puszczenie', 'Przytrzymaj · puść E', 'X · ponownie X'],
@@ -41,7 +42,7 @@ let current = 0
 function show(index) {
   current = (index + entries.length) % entries.length
   const [file, name, desc, alt] = entries[current]
-  get('scene').src = 'assets/' + file + '.png?v=050t1'
+  get('scene').src = 'assets/' + file + '.png?v=050t3'
   get('scene').alt = alt
   get('title').textContent = get('legend').textContent = name
   get('counter').textContent = roman[current] + ' / VI'
