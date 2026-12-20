@@ -2,11 +2,11 @@
 
 Na balkonie pada deszcz. Za plecami masz wrota, a za nimi schody. Przejdź otwarcie gry i dziewięć komnat losowanego lochu. Próbę kończy komnata z witrażem.
 
-**[Pobierz v0.5.0-test.3](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.3)** · [Zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/) · [Trzeci gwizd i Kaplica Popiołu, v0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0)
+**[Pobierz v0.5.0-test.4](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.4)** · [Zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/) · [Trzeci gwizd i Kaplica Popiołu, v0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0)
 
 ![Widok z wieży](assets/dolina.png)
 
-W **v0.5.0-test.3** przeciwnicy czekają w półmroku i za osłonami. Zmieniły się także wyposażenie komnat, ruch rycerza, odgłosy walki i reakcje na trafienia.
+W **v0.5.0-test.4** przeciwnicy szybciej doskakują do rycerza, mocniej uderzają i zapamiętują, jak walczysz. Spróbuj zmienić rytm cięć i kierunek uniku. W komnatach pojawiły się zasadzki w parach, a trafienie zależy od tego, którędy naprawdę przechodzi ostrze.
 
 Na balkonie miecz masz przy pasie. Od pierwszej walki **C** lub **krzyżak w dół** chowa i dobywa broń. Z mieczem przy pasie możesz biec do przodu, trzymając **Shift** lub wciskając **L3**.
 
