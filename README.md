@@ -2,11 +2,13 @@
 
 Na balkonie pada deszcz. Za plecami masz wrota, a za nimi schody. Przejdź otwarcie gry i dziewięć komnat losowanego lochu. Próbę kończy komnata z witrażem.
 
-**[Pobierz v0.5.0-test.1](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.1)** · [Zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/) · [Trzeci gwizd i Kaplica Popiołu, v0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0)
+**[Pobierz v0.5.0-test.2](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.5.0-test.2)** · [Zwiastun i sterowanie](https://panbartosz.github.io/VCrawler-site/) · [Trzeci gwizd i Kaplica Popiołu, v0.4.0](https://github.com/PanBartosz/VCrawler-site/releases/tag/v0.4.0)
 
 ![Widok z wieży](assets/dolina.png)
 
-Rozpakuj całe archiwum. Uruchom `VCrawler.exe` w Windows lub `./VCrawler.x86_64` na Linuksie. Zostaw plik PCK i katalog z bibliotekami .NET obok programu. Wymagany jest system x86-64 i obsługa Vulkan. Gra jest po polsku, zawiera sceny przemocy i nie zapisuje postępu między sesjami.
+Wersja **v0.5.0-test.2** poprawia płynność między komnatami i zmienia sposób, w jaki przeciwnicy upadają i reagują na chwyt. W pauzie wybierz **Filtr obrazu**. Porównaj różne ustawienia z widokiem bez filtra za pomocą F1 lub X na padzie w panelu. Przy opinii podaj nazwę wariantu, siłę i miejsce w grze.
+
+Rozpakuj całe archiwum do osobnego katalogu. Uruchom `VCrawler.exe` w Windows lub `./VCrawler.x86_64` na Linuksie. Zostaw plik PCK i katalog z bibliotekami .NET obok programu. Wymagany jest system x86-64 i obsługa Vulkan. Gra jest po polsku, zawiera sceny przemocy i nie zapisuje postępu między sesjami.
 
 W pauzie sprawdzisz wersję gry. Pod ziemią zobaczysz tam również numer ziarna. Przy opisie błędu podaj oba numery i ostatnią wykonaną czynność.
 

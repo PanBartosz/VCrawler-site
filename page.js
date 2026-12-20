@@ -21,7 +21,8 @@ const controls = [
   ['Śledzenie celu', 'Tab', 'R3'],
   ['Sakwa w lochu', 'I', 'Krzyżak ←'],
   ['Leczenie · hartowanie', 'H · U', 'Krzyżak ↑ · →'],
-  ['Pauza', 'Esc', 'Menu']
+  ['Pauza', 'Esc', 'Menu'],
+  ['Porównaj w panelu filtra', 'F1', 'X']
 ]
 function controlsFor(which) {
   get('keys').replaceChildren()
