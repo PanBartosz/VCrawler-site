@@ -42,7 +42,7 @@ let current = 0
 function show(index) {
   current = (index + entries.length) % entries.length
   const [file, name, desc, alt] = entries[current]
-  get('scene').src = 'assets/' + file + '.png?v=050t4'
+  get('scene').src = 'assets/' + file + '.png?v=050t5'
   get('scene').alt = alt
   get('title').textContent = get('legend').textContent = name
   get('counter').textContent = roman[current] + ' / VI'
